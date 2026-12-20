@@ -1,0 +1,1 @@
+{"buy_slippage_bps":500,"dip_drop":-0.013,"dip_drop_uptrend":-0.012,"dip_max_bars":12,"dip_max_fall":-0.15,"dip_max_positions":3,"dip_size_pct":0.12,"dip_size_uptrend":0.25,"dip_stop_pct":0.01,"dip_take_pct":0.01,"dip_take_uptrend":0.02,"dip_uptrend_min":0.02,"lookback_bars":24,"sell_slippage_bps":10000,"short_bars":6,"universe_crash":-0.1}
